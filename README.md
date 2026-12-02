@@ -9,14 +9,16 @@
 
 * [Design Components](#design-components)
 * [Design Reasoning](#why-did-i-design-this)
-* [BOM](<BOM.csv>)
+* [BOM](BOM.csv)
 * [Graphs](#graphs)
 
 ## Files
-- [CAD (F3Z)](CAD/Cuprite.f3z)
-- [CAD (STEP)](CAD/Cuprite.step)
+- [Full assembly (Fusion archive)](CAD/Cuprite.f3z)
+- [Full assembly (STEP)](CAD/Cuprite.step)
 - [PCB Gerbers](PCB/Cuprite_ADXL_gerbers.zip)
-- [BOM](<BOM.csv>)
+- [Full printer BOM](BOM.csv)
+- [Klipper config](printer.cfg)
+- [Zine (PDF)](Zine/Zine.pdf)
 
 <img width="420" height="595" alt="A5 - 1" src="Zine/A5 - 1.png" />
 
@@ -34,23 +36,23 @@
 
 
 ## Design Components
-- Fast and Rigid Corexy Gantry
+- [Fast and Rigid Corexy Gantry](Gantry/README.md)
   * Monolith Inspired gantry
   * 12mm AWD using 2504 s55 nema 17s, with 48V
   * Full cnc components for rigidity and reduced mass
-- Solid Frame
+- [Solid Frame](Frame/README.md)
   * 4040 verticals and 2040/4040 horizontals
   * 5mm structural aluminum panels
-- Triple Z Axis
+- [Triple Z Axis](Z%20Assembly/README.md)
   * Triple Nema 17 G2Z
   * 9mm Belts
   * Maxwell motion coupling for accurate bed leveling (Inspired by ANNEX K3 Z)
-- Rigid Toolhead 
+- [Rigid Toolhead](Toolhead/README.md)
   * CNC and SLM toolhead
   * Custom hotend for a cheap long meltzone (~55mm)
   * Center of mass optimized
   * Duct design aided by CFD
-- Aesthetic panels
+- [Kumiko panels](Kumiko%20Panels/README.md)
   * Parametric Kumiko panels that allow for customizability
   * Covers up 1/2" of PIR insulation
   * Integrates an extrusion based door

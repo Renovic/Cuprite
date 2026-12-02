@@ -1,0 +1,45 @@
+Part,Qty,Unit USD,Total USD,Source,Notes
+2040 290mm,2,5.75,11.50,https://us.misumi-ec.com/vona2/detail/110302684350/?ProductCode=HFS5-2040-290&seriesCode=110302684350&tab=drawingAndSpecifications&Page=1,Y rail supports. Included in the full BOM quantity of six.
+2020 160mm,1,4.93,4.93,https://us.misumi-ec.com/vona2/detail/110302683830/?ProductCode=HFS5-2020-160&seriesCode=110302683830&tab=drawingAndSpecifications&Page=1,Front gantry brace.
+"MGN12H rail and carriage, 220 mm",1,28.99,28.99,https://kb-3d.com/store/motion/377-5506-kb3d-mgn12h-linear-rail-guide-with-carriage-multiple-lengths-1646161437836.html,Price estimate based on comparable-length rail.
+"MGN9H rail and carriage, 210 mm",2,31.99,63.98,https://kb-3d.com/store/motion/376-5145-kb3d-mgn9h-linear-rail-guide-with-carriage-multiple-lengths-1646161496437.html,
+2020x3mm 250mm Tube,1,14.60,14.60,https://www.aliexpress.us/item/3256808551971726.html,
+LDO 42STH48-2504AH-S55,4,28.00,112.00,https://kb-3d.com/store/stepper-motors-servos/2604-ldo-stepper-motor-high-temp-nema-17-42sth48-2504ah-s55-speedy-power-1651971790699.html,
+12mm belt 2.4M,1,18.99,18.99,https://diodekingsupply.com/products/gates-power-grip-gt2-epdm-belt-2-4-meter-closed-loop?variant=43449603883126,Cut two lengths of approximately 1121 mm.
+Gt2 20t 12mm,8,3.4725,27.78,https://www.aliexpress.us/item/2251832836965041.html,
+Gt2 20t 6mm,4,3.0575,12.23,https://www.aliexpress.us/item/2251832836965041.html,
+F605ZZ bearing,20,0.37,7.40,https://jlcmc.com/product/b/C15/BR8366/deep-groove-ball-bearings-with-flange-types?k=F605ZZ&productModelNumber=F605ZZ,
+605ZZ bearing,6,0.151667,0.91,https://jlcmc.com/product/b/C15/BR8364/deep-groove-ball-bearing-double-side-with-dust-cover?k=605ZZ&productModelNumber=605ZZ,
+F695ZZ bearing,4,0.20,0.80,https://jlcmc.com/product/b/C15/BR8366/deep-groove-ball-bearings-with-flange-types?k=F695ZZ&productModelNumber=F695ZZ,
+M3xD6x20mm,14,0.510714,7.15,https://www.aliexpress.us/item/3256807676471039.html,
+M5xD8x5mm,20,0.2015,4.03,https://www.aliexpress.us/item/3256807676471039.html,
+M3xD6x35mm,6,0.74,4.44,https://www.aliexpress.us/item/3256803877489650.html,
+5mmx40mm,4,0.7125,2.85,https://www.aliexpress.us/item/3256806837028480.html,
+0.5mm 5ID,16,0.12125,1.94,https://www.aliexpress.us/item/3256801859874107.html,
+1mm 5ID,6,0.351667,2.11,https://www.aliexpress.us/item/3256801859874107.html,
+6mm OD 9mm Length,4,0.33,1.32,https://www.aliexpress.us/item/3256805126221346.html,
+Rear Motor Mounts,4,26.52,106.08,https://jlccnc.com/cnc-machining-quote,
+Front Motor Mounts,4,25.605,102.42,https://jlccnc.com/cnc-machining-quote,
+Tensioners,2,17.54,35.08,https://jlccnc.com/cnc-machining-quote,
+XY Joints,4,32.47,129.88,https://jlccnc.com/cnc-machining-quote,
+X beam end crush block,2,,,https://jlccnc.com/cnc-machining-quote,Fabricate to CAD.
+X beam side crush block,8,,,https://jlccnc.com/cnc-machining-quote,Fabricate to CAD.
+M5x30 BHCS,4,0.04,0.16,https://jlcmc.com/product/s/E02/EDLG/iso-7380-hex-socket-button-head-screw,
+M5x16 BHCS,24,0.03,0.72,https://jlcmc.com/product/s/E02/EDLG/iso-7380-hex-socket-button-head-screw,
+M5x10 BHCS,1,0.02,0.02,https://jlcmc.com/product/s/E02/EDLG/iso-7380-hex-socket-button-head-screw,
+M5x8 BHCS,3,0.02,0.06,https://jlcmc.com/product/s/E02/EDLG/iso-7380-hex-socket-button-head-screw,
+M3x35 BHCS,4,0.03,0.12,,Price estimate.
+M3x10 BHCS,2,0.01,0.02,https://jlcmc.com/product/s/E02/EDLG/iso-7380-hex-socket-button-head-screw,
+M3x6 BHCS,8,0.01,0.08,https://jlcmc.com/product/s/E02/EDLG/iso-7380-hex-socket-button-head-screw,
+M3x45 SHCS,14,0.04,0.56,https://jlcmc.com/product/s/E02/EDLA/din-912-gb-t-70.1-standard-socket-head-cap-screws-full---half-thread,
+M3x30 SHCS,9,0.03,0.27,https://jlcmc.com/product/s/E02/EDLA/din-912-gb-t-70.1-standard-socket-head-cap-screws-full---half-thread,
+M3x25 FHCS,1,0.01,0.01,https://jlcmc.com/product/s/E02/EDLJ/din-7991-gb-t-70.3-hex-socket-countersunk-head-screw,
+M3x10 FHCS,8,0.01,0.08,https://jlcmc.com/product/s/E02/EDLJ/din-7991-gb-t-70.3-hex-socket-countersunk-head-screw,
+M3x6 FHCS,4,,,https://jlcmc.com/product/s/E02/EDLJ/din-7991-gb-t-70.3-hex-socket-countersunk-head-screw,
+M3x5 FHCS,12,0.01,0.12,,Price estimate.
+M5 Hex nut,4,0.11,0.44,https://jlcmc.com/product/s/E04/EMLC/anti-loosening-nut,
+M3 thin hex nut,9,0.05,0.45,https://jlcmc.com/product/s/E04/ELMJ/gb-t-6170-hex-nuts-m3%E2%80%93m48-carbon-steel-or-stainless-steel,
+M5 T nut,24,0.06,1.44,https://jlcmc.com/product/s/T02/TPAB/m3-m4-m5-roll-in-t-slot-nut-with-ball-spring-for-20-series-aluminum-profiles,
+M3 T nut,3,0.07,0.21,https://jlcmc.com/product/s/T02/TPAB/m3-m4-m5-roll-in-t-slot-nut-with-ball-spring-for-20-series-aluminum-profiles,
+M5 flat washer,4,0.01,0.04,,Price estimate.
+M3 flat washer,9,0.01,0.09,,Price estimate.

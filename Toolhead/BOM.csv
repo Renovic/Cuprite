@@ -1,0 +1,39 @@
+Part,Qty,Unit USD,Total USD,Source,Notes
+STD6 ceramic heater set,1,19.43,19.43,https://trianglelab.net/products/std6?VariantsId=11907,Two elements and four clips.
+E3 S1 Bimetallic heatbreak,1,5.70,5.70,https://www.aliexpress.us/item/3256805790699617.html,
+130k RPM Fan,1,13.86,13.86,https://www.aliexpress.us/item/3256808315658138.html,
+CPAP Tube,1,7.00,7.00,https://www.ebay.com/itm/197951054068?itmmeta=01KSKRKVPZHTJWCMN59X1VYEBX&hash=item2e16cd60f4:g:LnQAAOSwAiVfl0OX,
+K1 gearset,1,9.07,9.07,https://www.aliexpress.us/item/3256808414846514.html,
+LDO-36STH20-1004,1,19.99,19.99,https://kb-3d.com/store/stepper-motors-servos/460-ldo-nema-14-high-temp-stepper-motor-36sth20-1004ahg-1640706867164.html,
+624ZZ,1,0.10,0.10,https://jlcmc.com/product/b/C15/BR8364/deep-groove-ball-bearing-double-side-with-dust-cover,
+MR84ZZ bearing,10,1.006,10.06,https://www.aliexpress.us/item/3256809175647670.html,One bearing installed. Quantity reflects pack size.
+Heatblock brace,1,11.90,11.90,,
+Ducts,1,31.56,31.56,,
+Belt Clamp,2,4.00,8.00,https://jlc3dp.com/3d-printing-quote,
+Belt Clip,2,4.00,8.00,,
+Center Block,1,86.06,86.06,https://jlccnc.com/cnc-machining-quote,
+Extruder Housing,1,39.21,39.21,https://jlccnc.com/cnc-machining-quote,
+Hotend Block,1,50.21,50.21,https://jlccnc.com/cnc-machining-quote,
+Hose Clamps,10,0.187,1.87,https://www.aliexpress.us/item/3256807343760250.html,Match clamps to the CPAP hose.
+Nozzle,1,5.00,5.00,,Price estimate. Match the thread and length to the hotend.
+Thermistor,1,3.00,3.00,,Price estimate. Match the sensor to the controller configuration.
+Beacon low-profile probe,1,81.50,81.50,https://www.beacon3d.com/product/beacon-h/,
+Beacon Sherlock mount,1,,,,Print using the toolhead CAD.
+684-ZZ bearing (4 x 9 x 4 mm),2,0.60,1.20,,Included in the estimate if sourced separately. Check your gearset contents.
+Reduction gear bearing (3 x 6 x 2.5 mm),1,0.80,0.80,,Included in the estimate if sourced separately. Check your gearset contents.
+Idler spacer (4 x 6 x 1 mm),1,0.15,0.15,,Price estimate.
+Extruder tension block,1,,,,Print using the CAD.
+4 mm idler spacer,1,,,,Print using the CAD.
+130K CPAP blower mount,1,,,,Frame-mounted part of the CPAP setup.
+M3x8 BHCS,4,0.01,0.04,https://jlcmc.com/product/s/E02/EDLG/iso-7380-hex-socket-button-head-screw,
+M3x12 BHCS,2,0.01,0.02,https://jlcmc.com/product/s/E02/EDLG/iso-7380-hex-socket-button-head-screw,
+M5x12 BHCS,2,0.03,0.06,,Price estimate.
+M3x12 SHCS,4,0.02,0.08,https://jlcmc.com/product/s/E02/EDLA/din-912-gb-t-70.1-standard-socket-head-cap-screws-full---half-thread,
+M3x8 FHCS,9,0.01,0.09,https://jlcmc.com/product/s/E02/EDLJ/din-7991-gb-t-70.3-hex-socket-countersunk-head-screw,Count from the standalone Toolhead STEP.
+M3x6 FHCS,2,,,https://jlcmc.com/product/s/E02/EDLJ/din-7991-gb-t-70.3-hex-socket-countersunk-head-screw,
+M3 D4x12 Shoulder,2,0.40,0.80,,Price estimate.
+M2.5x2.5 set screw,1,0.09,0.09,https://jlcmc.com/product/s/E02/EDLR/din-913-914-915-916-hex-socket-set-screw-(flat-cone-cup-point-end),
+M4x4 set screw,1,0.01,0.01,https://jlcmc.com/product/s/E02/EDLR/din-913-914-915-916-hex-socket-set-screw-(flat-cone-cup-point-end),
+M3 Hex nut,1,0.04,0.04,https://jlcmc.com/product/s/E04/ELMJ/gb-t-6170-hex-nuts-m3%E2%80%93m48-carbon-steel-or-stainless-steel,
+M5 thin hex nut,2,0.08,0.16,https://jlcmc.com/product/s/E04/ELMJ/gb-t-6170-hex-nuts-m3%E2%80%93m48-carbon-steel-or-stainless-steel,
+McMaster 90358A002 screw,2,0.80,1.60,https://www.mcmaster.com/90358A002/,

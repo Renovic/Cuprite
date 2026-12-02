@@ -1,0 +1,34 @@
+Part,Qty,Unit USD,Total USD,Source,Notes
+"MGN12H rail and carriage, 200 mm",3,28.99,86.97,https://kb-3d.com/store/motion/377-5506-kb3d-mgn12h-linear-rail-guide-with-carriage-multiple-lengths-1646161437836.html,Price estimate based on comparable-length rail.
+Salad Fork 160 mm bed plate,1,51.00,51.00,https://mandalaroseworks.com/products/salad-fork-160-bed,
+JLC Flex heater,1,20.01,20.01,https://flexheater.jlcpcb.com/quote,
+Galileo 2 Z drive kit,3,39.99,119.97,https://www.filastruder.com/products/galileo-2-extruder-and-z-drive-kits,One kit per drive.
+9mm 2m,1,23.80,23.80,https://www.filastruder.com/collections/gates/products/gates-2gt-belts-high-temperature-epdm?variant=31777554890823,
+20t Gt2 9mm Pulley 8mm ID,3,5.64,16.92,https://www.aliexpress.us/item/2255800930086012.html,Three idler pulleys. Drive pulleys are separate.
+8x45mm M5,3,1.72,5.16,https://jlcmc.com/product/s/B08/BACD/linear-shaft-solid-straight-one-end-with-internal-thread-g6-tolerance,Cuprite v41 CAD verifies 8 mm diameter and 45 mm length with an M5 x 0.8 internal thread.
+"Bed springs, 4 pack",1,5.99,5.99,https://www.ideaformer-3d.com/products/3d-printer-parts-spring-for-heated-bed-leveling-extruder-strong-spring-bore-3-4-5mm-outer-diameter-6-8-10mm-length15-20-25mm,Three springs used. Match dimensions to CAD.
+MR148ZZ,6,0.185,1.11,https://jlcmc.com/product/b/C15/BR8364/deep-groove-ball-bearing-double-side-with-dust-cover,Six for Z idlers. Add two per drive if missing from the drive kits.
+0.5mm 8ID,9,0.241111,2.17,https://www.aliexpress.us/item/3256801859874107.html,
+Belt Clamp,3,4.00,12.00,https://jlc3dp.com/3d-printing-quote,
+Z Joints,3,11.05,33.15,https://jlc3dp.com/3d-printing-quote,
+Z Idlers,3,21.68,65.04,https://jlccnc.com/cnc-machining-quote,
+Laser-cut bed frame,1,,,https://jlccnc.com/cnc-machining-quote,Obtain a fabrication quote.
+1 mm shim (8 mm ID),3,0.35,1.05,https://www.aliexpress.us/item/3256801859874107.html,One per Z idler in the existing assembly.
+G2Z gearbox block,3,,,,Print using the CAD.
+G2Z sealing block,3,,,,Print using the CAD.
+G2Z housing,3,,,,Print using the CAD.
+Z idler mount,3,,,,Print using the CAD.
+M5x40 BHCS,3,0.09,0.27,https://jlcmc.com/product/s/E02/EDLG/iso-7380-hex-socket-button-head-screw,
+M5x35 BHCS,3,0.09,0.27,,Price estimate.
+M5x16 BHCS,7,0.03,0.21,https://jlcmc.com/product/s/E02/EDLG/iso-7380-hex-socket-button-head-screw,
+M5x10 BHCS,5,0.02,0.10,https://jlcmc.com/product/s/E02/EDLG/iso-7380-hex-socket-button-head-screw,
+M5x8 BHCS,3,0.02,0.06,https://jlcmc.com/product/s/E02/EDLG/iso-7380-hex-socket-button-head-screw,
+M3x35 BHCS,3,0.03,0.09,,Price estimate.
+M3x16 BHCS,12,0.02,0.24,,Price estimate.
+M3x45 SHCS,6,0.04,0.24,https://jlcmc.com/product/s/E02/EDLA/din-912-gb-t-70.1-standard-socket-head-cap-screws-full---half-thread,
+M3x30 SHCS,9,0.03,0.27,https://jlcmc.com/product/s/E02/EDLA/din-912-gb-t-70.1-standard-socket-head-cap-screws-full---half-thread,
+M3x25 SHCS,3,0.03,0.09,,Price estimate.
+M3x10 SHCS,3,0.01,0.03,https://jlcmc.com/product/s/E02/EDLA/din-912-gb-t-70.1-standard-socket-head-cap-screws-full---half-thread,
+M3 5x4 Heatset Insert,12,0.07,0.84,https://www.aliexpress.us/item/3256805885174058.html,G2Z drives.
+M5 T nut,15,0.06,0.90,https://jlcmc.com/product/s/T02/TPAB/m3-m4-m5-roll-in-t-slot-nut-with-ball-spring-for-20-series-aluminum-profiles,
+M3 T nut,3,0.07,0.21,https://jlcmc.com/product/s/T02/TPAB/m3-m4-m5-roll-in-t-slot-nut-with-ball-spring-for-20-series-aluminum-profiles,
